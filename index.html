@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4a2f1f">
+<title>Ashik &amp; Fathimi | Nikah Invitation</title>
+<meta name="description" content="Join us for the Nikah of Ashik S &amp; Fathimi N on Sunday, 17th January 2027, 11:30 AM at Fizaka Auditorium, Puthentheruvu.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%234a2f1f'/%3E%3Cpath d='M32 14l10 18-10 18-10-18z' fill='none' stroke='%23c5a15a' stroke-width='3'/%3E%3C/svg%3E">
+
+<!-- Open Graph / WhatsApp -->
+<link rel="canonical" href="https://ashik-fathimi.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ashik-fathimi.vercel.app/">
+<meta property="og:site_name" content="Ashik &amp; Fathimi">
+<meta property="og:title" content="Ashik &amp; Fathimi | Nikah Invitation">
+<meta property="og:description" content="Join us for the Nikah of Ashik S &amp; Fathimi N on Sunday, 17th January 2027, 11:30 AM at Fizaka Auditorium, Puthentheruvu.">
+<meta property="og:image" content="https://ashik-fathimi.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ashik and Fathimi smiling at each other, with the text Ashik &amp; Fathimi, Nikah, 17 January 2027">
+<meta name="twitter:url" content="https://ashik-fathimi.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ashik &amp; Fathimi | Nikah Invitation">
+<meta name="twitter:description" content="Join us for the Nikah of Ashik S &amp; Fathimi N on Sunday, 17th January 2027, 11:30 AM at Fizaka Auditorium, Puthentheruvu.">
+<meta name="twitter:image" content="https://ashik-fathimi.vercel.app/og.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="assets/Allura.woff2" crossorigin>
+<link rel="preload" as="image" href="assets/cover.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" loop preload="none">
+  <source src="assets/audio.mp3" type="audio/mpeg">
+</audio>
+
+<div id="env" role="button" tabindex="0" aria-label="Tap to open invitation">
+  <h1 class="script">Ashik &amp; Fathimi</h1>
+  <div class="sub">Are Getting Married!</div>
+  <div class="hint caps">Tap to Open Invitation</div>
+</div>
+
+<main>
+<section class="hero dark" id="hero">
+  <h1 class="script h-name a1">Ashik</h1>
+  <p class="amp a2">&amp;</p>
+  <h1 class="script h-name a3">Fathimi</h1>
+  <p class="h-nikah a4">NIKAH</p>
+  <div class="meta caps a5">
+    <span class="h-date">Sunday, 17<span class="ord">th</span> January 2027</span>
+    <span>11:30 AM</span>
+    <span class="h-venue">Fizaka Auditorium, Puthentheruvu</span>
+  </div>
+  <button type="button" class="scrolldn a6" id="scrolldn" aria-label="Scroll down to the invitation">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>
+  </button>
+</section>
+
+<section class="light" id="story">
+  <p class="msg fade">As we begin a beautiful new chapter together, we would be honored to have you join us on our special day. Your presence and prayers will make our celebration truly meaningful.</p>
+  <p class="msg fade" style="margin-top:20px"><strong class="wl">With Love,</strong><br><span class="script sign">Ashik S &amp; Fathimi N</span></p>
+  <div class="divider fade"><span></span><i></i><span></span></div>
+  <h2 class="script fade">Counting Down to Forever</h2>
+  <div class="cd fade" id="cd" role="timer" aria-label="Countdown to the Nikah">
+    <div><b>--</b><small>DAYS</small></div><i>:</i><div><b>--</b><small>HOURS</small></div><i>:</i><div><b>--</b><small>MINUTES</small></div><i>:</i><div><b>--</b><small>SECONDS</small></div>
+  </div>
+  <p class="note fade" id="cdnote" hidden>Counting down to 11:30 AM on 17th January 2027.</p>
+</section>
+
+<section class="info dark" id="nikah">
+  <div class="in">
+    <h3>NIKAH INFO</h3>
+    <div class="when fade">
+      <div class="m">SUNDAY</div><div class="d">17</div><div class="bar"></div><div class="m">JANUARY<br>2027</div>
+    </div>
+    <div class="lbl">Time</div><div class="big">11:30 AM &ndash; 12:00 Noon</div>
+    <div class="lbl">Venue</div><div class="big">Fizaka Auditorium,<br>Puthentheruvu</div>
+    <div class="cal fade" aria-label="Calendar for January 2027, Sunday 17th January highlighted">
+      <h4>January 2027</h4><div class="g" id="calg"></div>
+    </div>
+    <a class="addcal" id="addcal" target="_blank" rel="noopener" href="#" aria-disabled="true">Add to Calendar</a>
+    <p class="note" id="calnote" hidden>Calendar reminder is not available right now.</p>
+  </div>
+</section>
+
+<section class="gal" id="memories">
+  <h2 class="script fade">Little Moments, Beautiful Memories</h2>
+  <div class="gal-wrap">
+    <figure class="pol pol-a slide-l">
+      <img src="assets/memory.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="Ashik and Fathimi in matching lavender outfits, smiling at each other">
+    </figure>
+    <figure class="pol pol-b slide-r">
+      <img src="assets/memory2.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="Ashik and Fathimi together in a warm, sunlit selfie">
+    </figure>
+  </div>
+</section>
+
+<section class="famsec" id="families">
+  <h2 class="script fade">Our Families</h2>
+  <div class="fgrid">
+    <article class="fbox fade">
+      <p class="tag">Groom's Family</p>
+      <h4>Ashik S</h4><div class="ln"></div>
+      <p class="rel">Son of</p>
+      <p class="par">Salim Kunju &amp; Rasheedha</p>
+    </article>
+    <article class="fbox fade">
+      <p class="tag">Bride's Family</p>
+      <h4>Fathimi N</h4><div class="ln"></div>
+      <p class="rel">Daughter of</p>
+      <p class="par">Abdul Salam H &amp; Nizamani S</p>
+    </article>
+  </div>
+</section>
+
+<section class="dark venue" id="venue">
+  <div class="vwrap">
+    <h2 class="script fade">The Venue</h2>
+    <div class="vcard fade">
+      <div class="ven">Fizaka Auditorium</div>
+      <div class="ln"></div>
+      <p class="vl">Puthentheruvu</p>
+      <p class="vl">Nikah &ndash; 17th January 2027</p>
+      <p class="vl">11:30 AM</p>
+      <a class="btn" id="viewloc" href="#" target="_blank" rel="noopener" aria-disabled="true">View Location</a>
+      <p class="note" id="locnote" hidden>Location link will be shared soon.</p>
+    </div>
+  </div>
+</section>
+
+<section class="rsvp dark" id="wishes">
+  <div class="vwrap">
+    <div class="wcard fade">
+      <h3>Leave Your Blessings</h3>
+      <form id="wform" novalidate>
+        <label for="wn" class="sr">Your Name</label>
+        <input id="wn" autocomplete="name" maxlength="60" placeholder="Your Name*" required>
+        <label for="wm" class="sr">Your Wishes</label>
+        <textarea id="wm" rows="3" maxlength="400" placeholder="Your Wishes*" required></textarea>
+        <p class="err" id="werr" role="alert" aria-live="polite"></p>
+        <button id="wsend" type="submit">SEND WISHES</button>
+      </form>
+      <p class="note">Your wishes will open in WhatsApp, ready to send to the family.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<button type="button" id="mtoggle" class="mtoggle" aria-label="Pause music" hidden>
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16 9a4 4 0 010 6M18.5 6.5a8 8 0 010 11"/></svg>
+</button>
+
+<footer class="dark">
+  <h2 class="script fade">Ashik &amp; Fathimi</h2>
+  <p class="caps fcer fade">Nikah Ceremony</p>
+  <p class="fdate fade">17 &middot; 01 &middot; 2027</p>
+  <p class="fbless fade">With love and blessings from our families.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
