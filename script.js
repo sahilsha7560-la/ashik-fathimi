@@ -15,7 +15,7 @@ var WHATSAPP_NUMBER = "917594064467";
 /* ====================== */
 (function(){
   var NIKAH_DATE = "2027-01-17";
-  var names = "Ashik & Fathimi";
+  var names = "Fathimi & Ashik";
   var env = document.getElementById("env");
   var music = document.getElementById("bgMusic"), mt = document.getElementById("mtoggle");
 
@@ -108,7 +108,7 @@ var WHATSAPP_NUMBER = "917594064467";
       werr.textContent="";
       if(name.length<2){werr.textContent="Please enter your name.";n.focus();return}
       if(msg.length<2){werr.textContent="Please write your wishes.";m.focus();return}
-      var text="Wishes for Ashik & Fathimi \u2728\n\n"+msg+"\n\n\u2014 "+name;
+      var text="Wishes for Fathimi & Ashik \u2728\n\n"+msg+"\n\n\u2014 "+name;
       var url="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(text);
       var w=window.open(url,"_blank");
       if(w){try{w.opener=null}catch(e){}}else window.location.href=url;

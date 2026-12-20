@@ -1,4 +1,4 @@
-# Ashik & Fathimi – Nikah Invitation
+# Fathimi & Ashik – Nikah Invitation
 
 Static site (HTML/CSS/JS). Open `index.html` or deploy the folder to any static host.
 
