@@ -11,7 +11,7 @@ var VENUE = "Fizaka Auditorium, Puthentheruvu";
 var MAP_URL = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Fizaka Auditorium, Puthentheruvu");
 
 /* Wishes are sent to this WhatsApp number (country code 91 + number). */
-var WHATSAPP_NUMBER = "917594064467";
+var WHATSAPP_NUMBER = "919961194461";
 /* ====================== */
 (function(){
   var NIKAH_DATE = "2027-01-17";
